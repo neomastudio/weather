@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  ///////////////clr-light//////////////
+  --clr-sunnyYellow: #ffd77a;
+  --clr-softOrange: #ffa449;
+  --clr-gray: #444;
+  --clr-powderSky: #eaf4ff;
+  --clr-foggyBlueGray: #c5d8eb;
+  --clr-blueGray: #94a3b8;
+  --clr-blueSky: #7cc3ff;
+  //////////////clr-dark/////////////////
+  --clr-nightSpace: #0e141b;
+  --clr-deepBlue: #243241;
+  --clr-iceWhite: #e6ecf3;
+  --clr-iceBlue: #9ad6ff;
+  --clr-electricBlue: #4aa3e8;
+  --clr-warmSunset: #ffc266;
+  --clr-deepOrange: #ff9e3d;
+}
+:root[lang="en"] {
+  --font-Roboto: "Roboto", sans-serif;
+}
+:root[lang="fa"] {
+  --font-Roboto: "Noto Sans Arabic", sans-serif;
+  line-height: 1.2;
+}
+html {
+  font-size: 16px;
+}
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+  .typing {
+    width: 10ch !important;
+    animation: opacities 1s ease-in-out 5.5s 1 forwards !important;
+    border: none !important;
+  }
+}
+@media (max-width: 480px) {
+  html {
+    font-size: 12px;
+  }
+}
+@media (max-height:800px) and (min-width: 1000px) {
+  .card-weather{
+    padding: 1% 0% !important;
+    width: 40% !important;
+  }
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+    opacity: 1;
+  }
+  to {
+    width: 21%;
+    opacity: 1;
+  }
+}
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+@keyframes opacities {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

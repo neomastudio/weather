@@ -1,0 +1,20 @@
+{
+    "header":"آب و هوا",
+    "title":"آب و هوای فعلی شهر شما",
+    "button":"بزن بریم",
+    "Temperature":"دما(C°) :",
+    "maxTemperature":"بیشترین دما :",
+    "minTemperature":"کمترین  دما :",
+    "wind":"سرعت باد(m/s) :",
+    "Pressure":"فشار(hPa) :",
+    "Humidity":"رطوبت(%) :",
+    "Longitude":"طول جغرافیایی :",
+    "Latitude":"عرض جغرافیایی :",
+    "change":"تغییر موقعیت",
+    "city":"شهر خود را وارد کنید :",
+    "enter":"تغییر شهر",
+    "errorMessage":{
+        "notValid":"خطا در دریافت اطلاعات"
+    }
+    
+}

@@ -1,0 +1,19 @@
+{
+    "header":"weather",
+    "title":"Current weather of your city",
+    "button":"Lets go",
+    "Temperature":"Temp(°C) :",
+    "maxTemperature":"Max-Temp :",
+    "minTemperature":"Min-Temp :",
+    "wind":"Wind-speed(m/s) :",
+    "Pressure":"Pressure(hPa) :",
+    "Humidity":"Humidity(%) :",
+    "Longitude":"Longitude :",
+    "Latitude":"Latitude :",
+    "change":"Change position",
+    "city":"Enter your city :",
+    "enter":"Change city",
+    "errorMessage":{
+        "notValid":"Error receiving information!"
+    }
+}
