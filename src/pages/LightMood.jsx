@@ -3,6 +3,7 @@ import { LanguageContext } from "../contexts/LanguageContext";
 import { useState, useEffect } from "react";
 import { CityContext } from "../contexts/CityContext";
 import { WeatherContext } from "../contexts/WeatherContext";
+import lightVideo from '../assets/lightMovie-desk.mp4';
 
 export default function LightMood() {
   const { translation,lang } = useContext(LanguageContext);
@@ -27,7 +28,7 @@ export default function LightMood() {
       <div className="section-one-li">
         <div className="video-bg">
           <video className="dgVideo" autoPlay muted playsInline>
-            <source src="/videos/lightMovie-desk.mp4" />
+            <source src={lightVideo} />
           </video>
         </div>
         <div className="caption-bg">

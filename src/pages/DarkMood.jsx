@@ -3,6 +3,7 @@ import { LanguageContext } from "../contexts/LanguageContext";
 import { useState, useEffect } from "react";
 import { CityContext } from "../contexts/CityContext";
 import { WeatherContext } from "../contexts/WeatherContext";
+import darkVideo from '../assets/darkMovie-desk.mp4';
 
 export default function DarkMood() {
   const { translation,lang } = useContext(LanguageContext);
@@ -27,7 +28,7 @@ export default function DarkMood() {
       <div className="section-one-da">
         <div className="video-bg">
           <video className="dgVideo" autoPlay muted playsInline>
-            <source src="/videos/darkMovie-desk.mp4" />
+            <source src={darkVideo} />
           </video>
         </div>
         <div className="caption-bg">
